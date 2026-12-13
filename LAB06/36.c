@@ -1,0 +1,13 @@
+#include<Stdio.h>
+#include<Stdlib.h>
+void main()
+{
+    int a[5],*p,sum=0;
+    p=a;
+    for(int i=0;i<5;i++)
+    {
+        scanf("%d",p+i);
+        sum+=*(p+i);
+    }
+    printf("%d",sum);
+}
